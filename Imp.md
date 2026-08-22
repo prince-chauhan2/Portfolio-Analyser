@@ -7,7 +7,7 @@ Charts & Visualization: Recharts or Chart.js
 
 Backend / API: Next.js API Routes (Node.js Serverless Functions)
 
-Database: PostgreSQL (via Supabase or Neon DB)
+Database:MongoDB (via MongoDB Atlas)
 
 ORM: Prisma
 
