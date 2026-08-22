@@ -9,9 +9,20 @@ Backend / API: Next.js API Routes (Node.js Serverless Functions)
 
 Database:MongoDB (via MongoDB Atlas)
 
-ORM: Prisma
+Fast Api , mongodb, pandas, upstock api, react .
 
 Market Data APIs: yfinance (via Python microservice) or Financial Modeling Prep / Alpha Vantage / Yahoo Finance APIs
+portfolio-project/
+├── frontend/                   # React App (Deploy to Vercel)
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
+│
+└── backend/                    # FastAPI App (Deploy to Render)
+    ├── main.py                 # The core API server
+    ├── database.py             # MongoDB connection logic
+    ├── requirements.txt        # python dependencies
+    └── .env                    # Store your MongoDB URI here
 portfolio-analyzer/
 ├── prisma/
 │   └── schema.prisma           # Database schema (User, Portfolio, Asset, Transaction)
