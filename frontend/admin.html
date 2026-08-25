@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Portfolio Analyser</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #eef2f5; margin: 0; display: flex; }
+        .sidebar { width: 250px; background: #1a252f; color: white; height: 100vh; padding: 20px; box-sizing: border-box; }
+        .sidebar h2 { margin-top: 0; font-size: 20px; border-bottom: 1px solid #2c3e50; padding-bottom: 10px; }
+        .sidebar ul { list-style: none; padding: 0; }
+        .sidebar li { padding: 12px 0; border-bottom: 1px solid #2c3e50; cursor: pointer; }
+        .sidebar li:hover { color: #3498db; }
+        .main-content { flex-grow: 1; padding: 30px; box-sizing: border-box; }
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+        .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 30px; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .card h3 { margin: 0 0 10px 0; color: #7f8c8d; font-size: 14px; text-transform: uppercase; }
+        .card .value { font-size: 24px; font-weight: bold; color: #2c3e50; }
+        table { width: 100%; background: white; border-collapse: collapse; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        th, td { padding: 15px; text-align: left; border-bottom: 1px solid #ecf0f1; }
+        th { background: #f8f9fa; color: #333; }
+        tr:hover { background: #f1f2f6; }
+        .status-active { color: #27ae60; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Admin Console</h2>
+        <ul>
+            <li>Dashboard Overview</li>
+            <li>User Management</li>
+            <li>System Health</li>
+            <li>Settings</li>
+            <li>Logout</li>
+        </ul>
+    </div>
+    <div class="main-content">
+        <div class="header">
+            <h1>System Overview</h1>
+            <div>Logged in as <strong>Admin</strong></div>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Active Users</h3>
+                <div class="value">1,248</div>
+            </div>
+            <div class="card">
+                <h3>Backtests Run (24h)</h3>
+                <div class="value">4,392</div>
+            </div>
+            <div class="card">
+                <h3>Avg. Platform Sharpe Ratio</h3>
+                <div class="value">1.45</div>
+            </div>
+            <div class="card">
+                <h3>API Engine Status</h3>
+                <div class="value" style="color: #27ae60;">Online & Stable</div>
+            </div>
+        </div>
+
+        <h2>Recent User Activity</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>User ID</th>
+                    <th>Email</th>
+                    <th>Active Strategy</th>
+                    <th>Last Login</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#USR-0921</td>
+                    <td>trader1@example.com</td>
+                    <td>Mean Reversion</td>
+                    <td>10 mins ago</td>
+                    <td class="status-active">Active</td>
+                </tr>
+                <tr>
+                    <td>#USR-0922</td>
+                    <td>quant_alpha@example.com</td>
+                    <td>Momentum Breakout</td>
+                    <td>1 hour ago</td>
+                    <td class="status-active">Active</td>
+                </tr>
+                <tr>
+                    <td>#USR-0923</td>
+                    <td>user3@example.com</td>
+                    <td>Index Arbitrage</td>
+                    <td>3 hours ago</td>
+                    <td class="status-active">Active</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
